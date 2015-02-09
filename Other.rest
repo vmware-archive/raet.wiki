@@ -2,14 +2,12 @@
 Quick Start
 ============
 
-Current RAET is provided as a PyPi package.
 
-To install on a UNIX based system use pip:
 
 .. code-block:: python
 
-def test(x):
-    pass
+    def test(x):
+        pass
 
 On OS X:
 
