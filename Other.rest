@@ -1,12 +1,3 @@
 ============
 Quick Start
 =============
-
-.. code-block::
-   
-    def test(x):
-        pass
-
-
-This is not in the code block
-
