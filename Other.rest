@@ -3,8 +3,10 @@ Quick Start
 =============
 
 .. code-block:: python
-def test(x):
-    pass
+   
+    def test(x):
+        pass
 
 
+This is not in the code block
 
