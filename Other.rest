@@ -1,0 +1,10 @@
+============
+Quick Start
+=============
+
+.. code-block:: python
+def test(x):
+    pass
+
+
+
