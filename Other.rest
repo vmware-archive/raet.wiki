@@ -2,7 +2,7 @@
 Quick Start
 =============
 
-.. code-block:: python
+.. code-block::
    
     def test(x):
         pass
